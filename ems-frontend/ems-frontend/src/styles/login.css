@@ -1,0 +1,49 @@
+.login-container{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background-size:cover;
+    background-position:center;
+}
+
+.login-card{
+    width:850px;
+    border-radius:15px;
+    overflow:hidden;
+    backdrop-filter:blur(10px);
+    transition:all 0.3s ease;
+}
+
+.login-card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 20px 45px rgba(0,0,0,0.35);
+}
+
+.login-image{
+    background:#f8f9fa;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.login-image img{
+    width:80%;
+}
+
+.login-form{
+    padding:40px;
+}
+
+.login-title{
+    font-weight:600;
+    margin-bottom:25px;
+}
+
+.login-btn{
+    transition:all 0.3s ease;
+}
+
+.login-btn:hover{
+    transform:scale(1.05);
+}

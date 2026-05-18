@@ -1,0 +1,82 @@
+/* 🔷 Page Background */
+body {
+  background-color: #f4f7fb;
+}
+
+/* 🔷 Header */
+.employee-header {
+  background: #ffffff;
+  border-radius: 12px;
+  border-left: 5px solid #0d6efd;
+}
+
+/* 🔷 Cards */
+.card {
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-5px) scale(1.02);
+  background: linear-gradient(135deg, #f8f9fa, #e9f2ff);
+}
+
+/* 🔷 Table Container */
+.table-container {
+  max-height: 400px;
+  overflow-y: auto;
+  border-radius: 10px;
+}
+
+/* 🔷 Scrollbar */
+.table-container::-webkit-scrollbar {
+  width: 6px;
+}
+
+.table-container::-webkit-scrollbar-thumb {
+  background: #0d6efd;
+  border-radius: 10px;
+}
+
+/* 🔷 Table */
+.table {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.table thead {
+  background: linear-gradient(to right, #0d6efd, #4dabf7);
+  color: white;
+}
+
+.table th {
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.table td {
+  font-size: 14px;
+}
+
+/* 🔥 Hover row */
+.table-hover tbody tr:hover {
+  background-color: #eef5ff;
+  transform: scale(1.01);
+  transition: 0.2s;
+}
+
+/* 🔷 Buttons */
+.btn {
+  border-radius: 8px;
+}
+
+.btn-outline-warning:hover {
+  background-color: #ffc107;
+  color: black;
+}
+
+.btn-outline-danger:hover {
+  background-color: #dc3545;
+  color: white;
+}

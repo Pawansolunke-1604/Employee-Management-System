@@ -1,0 +1,7 @@
+import axios from "axios";
+
+const API_URL = "http://localhost:8080/api/auth/login";
+
+export const loginUser = (data) => {
+  return axios.post(API_URL, data);
+};
