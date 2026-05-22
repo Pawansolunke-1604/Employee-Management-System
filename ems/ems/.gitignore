@@ -31,3 +31,11 @@ build/
 
 ### VS Code ###
 .vscode/
+
+#IDE
+.idea/
+.vscode/
+
+
+#environment varibles
+.env
